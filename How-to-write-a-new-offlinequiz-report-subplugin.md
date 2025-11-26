@@ -20,3 +20,4 @@ For offlinequiz to work you have to do the following things:
   * you have to provide the function add_to_navigation(navigation_node $navigation, $cm, $offlinequiz): navigation_node, which adds your navigation nodes.
   * you have to provide the report title with the function get_report_title() which is displayed at the top of your page
   * you have to implement the function get_navigation_key which just offers a key for your plugin to see which tab is used in the navigation
+  * you may implement the function route($offlinequiz, $cm, $course, $tab): string|false, which provides the option to redirect the user depending on request variables
