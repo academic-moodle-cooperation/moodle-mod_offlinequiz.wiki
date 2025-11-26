@@ -6,5 +6,5 @@ If you want to help, feel free to make suggestions in the issues-page or even ma
 
 Developer Documentation
 --------------------------------
-How to write an offlinequiz report subplugin
+[How to write an offlinequiz report subplugin](https://github.com/academic-moodle-cooperation/moodle-mod_offlinequiz/wiki/How-to-write-a-new-offlinequiz-report-subplugin)
 List of usable behat steps made by offlinequiz
