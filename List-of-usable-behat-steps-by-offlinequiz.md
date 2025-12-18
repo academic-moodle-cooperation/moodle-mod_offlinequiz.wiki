@@ -13,7 +13,7 @@ Then steps are used to test if the result is correct.
 *     And the following "mod_offlinequiz > offlinequizzes" exist:
       | name            | course | fileformat |
       | testofflinequiz | C1     | LATEX       |
-    Extends the official core step. the following fields are usable:
+    Extends the official core step. The following fields are usable:
     * pdfintro
     * introformat
     * timeopen
