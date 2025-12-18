@@ -1,15 +1,15 @@
 # General information
 
-offlinequiz is seperated into multiple smaller subplugins each just doing some part of the work for the plugin. While this wasn't the intended way of programming when the plugin was released, it got more and more seperated into smaller subplugins. With the recent (5.0) inclusion of identified subplugin we started implementing some hooks that you can provide to improve offlinequiz without needing to change the offlinequiz core. If you have any suggestions for additional hooks feel free to contact us via ticket, we are happy to help.
+Offlinequiz is seperated into multiple smaller subplugins each just doing some part of the work for the plugin. While this wasn't the intended way of programming when the plugin was released, it got more and more seperated into smaller subplugins. With the recent (5.0) inclusion of identified subplugin we started implementing some hooks that you can provide to improve offlinequiz without needing to change the offlinequiz core. If you have any suggestions for additional hooks feel free to contact us via github, we are happy to help.
 
 
 # List of official offlinequiz subplugins
 At the moment there are the following subplugins:
-1. rimport: Responsible for uploading and evaluating the scanned pages as well as scanned pages for students.
-2. overview: Responsible for displaying the results of the tests
-3. correct: anything that has to do with changing results after the evaluation is done in this subplugin.
-4. statistics: Calculating and displaying the statistics of the test after the first evaluation
-5. identified: For printing answer forms with prefilled idnumber crosses
+1. **rimport**: Responsible for uploading and evaluating the scanned pages as well as scanned pages for students.
+2. **overview**: Responsible for displaying the results of the tests
+3. **correct**: anything that has to do with changing results after the evaluation is done in this subplugin.
+4. **statistics**: Calculating and displaying the statistics of the test after the first evaluation
+5. **identified**: For printing answer forms with prefilled idnumber crosses
 
 ## Writing your own offlinequiz subplugin
 For offlinequiz to work you have to do the following things:
