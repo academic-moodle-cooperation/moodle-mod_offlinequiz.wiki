@@ -9,7 +9,7 @@ When steps are used to click through the web pages. You should use these to make
 Then steps are used to test if the result is correct.
 
 ## offlinequiz core
-### "given" steps
+### Given steps
 *     And the following "mod_offlinequiz > offlinequizzes" exist:
       | name            | course | fileformat |
       | testofflinequiz | C1     | LATEX       |
