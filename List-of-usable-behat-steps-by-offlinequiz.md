@@ -48,19 +48,19 @@ Then steps are used to test if the result is correct.
       | name        |
       | duplicate 1 |
       | duplicate 2 |
-Duplicates the named activites all at once with the bulk action option
+  Duplicates the named activites all at once with the bulk action option
 ## offlinequiz correct
 ### When Steps
 *     I click on the edit icon number 3 in the upload number 2
-On the uploaded files page clicks on the edit icon in a certain upload. If you upload a zip file there are multiple sub-files, so you have to provide the exact number here too
+  On the uploaded files page clicks on the edit icon in a certain upload. If you upload a zip file there are multiple sub-files, so you have to provide the exact number here too
 ## offlinequiz_overview
 ### When Steps
 *     I "Show all results" in the offlinequiz result overview of the offlinequiz "testofflinequiz"
-Goes to the overview report page of the given offlinequiz and uses the select to display the given version of the report
+  Goes to the overview report page of the given offlinequiz and uses the select to display the given version of the report
 ### Then steps
 *     I should see "This is a test" 16 times
-Tests if there is a text a certain amount of times. 
+  Tests if there is a text a certain amount of times. 
 ## offlinequiz_rimport
 ### when steps
 *     I upload the file "/mod/../import_multipage_incomplete.zip" to the offlinequiz "testofflinequiz" and let it evaluate
-Uploads the given file to the offlinequiz and runs the cron so long until no further adhoc task is there
+  Uploads the given file to the offlinequiz and runs the cron so long until no further adhoc task is there
