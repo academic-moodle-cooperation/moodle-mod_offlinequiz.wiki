@@ -13,7 +13,7 @@ Then steps are used to test if the result is correct.
 *     And the following "mod_offlinequiz > offlinequizzes" exist:
       | name            | course | fileformat |
       | testofflinequiz | C1     | LATEX       |
-    extends the official core step. the following fields are usable:
+    Extends the official core step. the following fields are usable:
     * pdfintro
     * introformat
     * timeopen
@@ -48,7 +48,7 @@ Then steps are used to test if the result is correct.
       | name        |
       | duplicate 1 |
       | duplicate 2 |
-duplicates the named activites all at once with the bulk action option
+Duplicates the named activites all at once with the bulk action option
 ## offlinequiz correct
 ### When Steps
 *     I click on the edit icon number 3 in the upload number 2
@@ -56,7 +56,7 @@ On the uploaded files page clicks on the edit icon in a certain upload. If you u
 ## offlinequiz_overview
 ### When Steps
 *     I "Show all results" in the offlinequiz result overview of the offlinequiz "testofflinequiz"
-goes to the overview report page of the given offlinequiz and uses the select to display the given version of the report
+Goes to the overview report page of the given offlinequiz and uses the select to display the given version of the report
 ### Then steps
 *     I should see "This is a test" 16 times
 Tests if there is a text a certain amount of times. 
