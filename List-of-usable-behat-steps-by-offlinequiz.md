@@ -42,7 +42,7 @@ Then steps are used to test if the result is correct.
 *     The following questions are added to the offlinequiz "testofflinequiz"
       | questioncategory  | questionname     | group | maxmark |
       | Test questions    | Multi-choice-001 | A     | 1       |
-  adds questions to the database with SQL
+  Adds questions to the database with SQL
 ### When Steps
 *     I duplicate the following activities:
       | name        |
